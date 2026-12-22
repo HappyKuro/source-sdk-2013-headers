@@ -13,9 +13,9 @@ project files, binaries, or generated build output.
 ## Snapshot provenance
 
 - Upstream repository: `ValveSoftware/source-sdk-2013`
-- Upstream revision: `88fa198fba3fb85d46d4c95018254693fdc3af0a`
-- Generated: 2026-07-31
-- Files: 3,274
+- Upstream revision: `20709ee115380dea9bdab5da70243262d25ae1dd`
+- Generated: 2026-12-22
+- Files: 3,276
 
 The exact source file list and SHA-256 checksums are recorded in
 [`MANIFEST.sha256`](MANIFEST.sha256).
